@@ -8,7 +8,7 @@ body {
 }
 
 .container-navbar {
-  background-color: #444;
+  background-color: crimson;
   height: 10vh;
   width: 100%;
 }
@@ -17,6 +17,7 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
+  height: 100px;
 }
 
 .li-navbar {
