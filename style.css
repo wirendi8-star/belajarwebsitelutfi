@@ -3,13 +3,10 @@ html {
   margin: 0px;
   padding: 0px;
 }
-body {
-  background-color: tomato;
-}
 
 .container-navbar {
   background-color: crimson;
-  height: 10vh;
+  height: 5vh;
   width: 100%;
 }
 
@@ -46,7 +43,7 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  height: 80vh;
+  height: 90vh;
 }
 
 .a-content {
@@ -78,10 +75,11 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  height: 10vh;
+  height: 5vh;
 }
 
 .h1-container {
   font-size: 30px;
+  color: white;
 }
 
