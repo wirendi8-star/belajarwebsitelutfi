@@ -6,12 +6,13 @@ html {
 
 .container-navbar {
   background-color: crimson;
-  height: 10vh;
+  height: 5vh;
   width: 100%;
 }
 
 .ul-navbar {
   display: flex;
+  height: 100px;
   justify-content: center;
   align-items: center;
 }
@@ -42,7 +43,7 @@ html {
   display: flex;
   justify-content: center;
   align-items: center;
-  height: 80vh;
+  height: 90vh;
 }
 
 .a-content {
@@ -74,7 +75,7 @@ html {
   display: flex;
   justify-content: center;
   align-items: center;
-  height: 10vh;
+  height: 5vh;
 }
 
 .h1-container {
