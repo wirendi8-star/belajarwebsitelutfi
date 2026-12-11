@@ -12,6 +12,7 @@ html {
 
 .ul-navbar {
   display: flex;
+  height: 100px;
   justify-content: center;
   align-items: center;
 }
@@ -19,7 +20,7 @@ html {
 .li-navbar {
   color: #fff;
   margin: 5px;
-  padding: 20px;
+  padding: 10px;
   list-style-type: none;
   font-size: 30px;
 }
